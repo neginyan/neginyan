@@ -17,7 +17,9 @@ Actions) and an archived version with a DOI.
 
 | Paper | Preprint | Code | Checks |
 |---|---|---|---|
-| *Beyond few harmonics: the lower side of the logarithmic law of the resolution gap for windows with a weak ripple* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23932698.svg)](https://doi.org/10.5281/zenodo.23932698) | [resolution-gap-weak-ripple](https://github.com/neginyan/resolution-gap-weak-ripple) | 20 |
+| *Wherever the observer focuses: the lower side of the logarithmic law of the resolution gap at every focus and every resolution* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24371172.svg)](https://doi.org/10.5281/zenodo.24371172) | [resolution-gap-every-focus](https://github.com/neginyan/resolution-gap-every-focus) | 16 |
+| *When does the fog lift? A switching rule fixed on synthetic worlds, tested by pre-registration on pretrained image diffusion models* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24301908.svg)](https://doi.org/10.5281/zenodo.24301908) | [fog-lift-switch](https://github.com/neginyan/fog-lift-switch) | 71 |
+| *Beyond few harmonics: the lower side of the logarithmic law of the resolution gap for windows with a weak ripple* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23932698.svg)](https://doi.org/10.5281/zenodo.23932698) | [resolution-gap-weak-ripple](https://github.com/neginyan/resolution-gap-weak-ripple) | 37 |
 | *Learned scores on the critically damped Langevin flow: a corrected sampler in 281 steps, and a metric-dependent fragility of the probability flow* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23899157.svg)](https://doi.org/10.5281/zenodo.23899157) | [cld-learned-score-samplers](https://github.com/neginyan/cld-learned-score-samplers) | 24 |
 | *How fine can a hidden ripple be? A two-sided logarithmic law for the resolution gap of the arrow of time* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23746971.svg)](https://doi.org/10.5281/zenodo.23746971) | [resolution-gap-two-sided](https://github.com/neginyan/resolution-gap-two-sided) | 77 |
 | *When the blur is slower than the flow: clipped and corrected samplers on the critically damped Langevin flow* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23689913.svg)](https://doi.org/10.5281/zenodo.23689913) | [cld-corrected-sampler](https://github.com/neginyan/cld-corrected-sampler) | 286 |
@@ -32,8 +34,10 @@ Actions) and an archived version with a DOI.
 
 #### Try it in your browser
 
-Seven short notebooks reproduce a central result each in a few minutes on a CPU (Google Colab, no installation):
+Eight short notebooks reproduce a central result each in a few minutes on Google Colab, with no installation (on a CPU, except the second part of the first one, which uses a free GPU):
 
+- **When does the fog lift?** A pretrained image diffusion model follows a closed-form Gaussian denoiser while the noise is a fog, and calls the network only after the fog lifts, detected while sampling without looking at image quality; the recorded pre-registered runs are replayed on a CPU in seconds, and 256 CIFAR-10 images are sampled on a free GPU with the network alone and with both switching rules.
+  [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neginyan/fog-lift-switch/blob/main/notebooks/demo_colab.ipynb)
 - **A corrected sampler in 281 steps.** One stored score network, one Brownian path: the Heun-type corrected sampler lands on the target at 281 steps, while Euler–Maruyama spreads every mode even at the same cost; and the handful of tail trajectories that break the probability-flow ODE, re-run with the learned and the exact score.
   [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/neginyan/cld-learned-score-samplers/blob/main/demo/cld_learned_score_demo.ipynb)
 - **How fine can a hidden ripple be?** The proved band for the resolution gap closes towards 1 from both sides as the blur shrinks, with the certified cells and the computed strips and combs inside it; a comb is a strip seen through a lens 256 times sharper.
@@ -51,6 +55,19 @@ Seven short notebooks reproduce a central result each in a few minutes on a CPU 
 
 #### In one line each
 
+- **Every focus.** For every periodic window whose ripple is weak in the
+  sup norm (η ≤ 1/ℓ), no choice of focus beats the lower side of the log
+  law: every state satisfies g√ℓ ≥ 1 − ε̄ for every ℓ = ln(1/σ) ≥ 55.26
+  (σ below about 10⁻²⁴), with no lower limit on σ; five statements, one for each kind of focus,
+  cover the whole map (proof, and computer-assisted proof by decimal
+  interval arithmetic).
+- **When does the fog lift?** A switching rule fixed on synthetic worlds
+  tells a pretrained image diffusion model when to stop following a
+  Gaussian denoiser and call the network; under pre-registration on two
+  unseen AFHQv2 networks all 8 main and all 9 replication hypotheses were
+  supported, saving about 25 % of network evaluations with FID within 3 %;
+  the partial failure on CIFAR-10 is reported with the same weight
+  (numerical).
 - **Beyond few harmonics.** The lower side of the log law extends to
   periodic windows with any number of harmonics whose ripple is weak or poor
   in low-frequency energy, for every state whose focus spans at least about
