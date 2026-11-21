@@ -17,6 +17,7 @@ Actions) and an archived version with a DOI.
 
 | Paper | Preprint | Code | Checks |
 |---|---|---|---|
+| *Wherever the observer focuses, whatever the ripple: the lower side of the logarithmic law of the resolution gap for every window of the class* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24418628.svg)](https://doi.org/10.5281/zenodo.24418628) | [resolution-gap-every-ripple](https://github.com/neginyan/resolution-gap-every-ripple) | 26 |
 | *Wherever the observer focuses: the lower side of the logarithmic law of the resolution gap at every focus and every resolution* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24371172.svg)](https://doi.org/10.5281/zenodo.24371172) | [resolution-gap-every-focus](https://github.com/neginyan/resolution-gap-every-focus) | 16 |
 | *When does the fog lift? A switching rule fixed on synthetic worlds, tested by pre-registration on pretrained image diffusion models* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24301908.svg)](https://doi.org/10.5281/zenodo.24301908) | [fog-lift-switch](https://github.com/neginyan/fog-lift-switch) | 71 |
 | *Beyond few harmonics: the lower side of the logarithmic law of the resolution gap for windows with a weak ripple* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23932698.svg)](https://doi.org/10.5281/zenodo.23932698) | [resolution-gap-weak-ripple](https://github.com/neginyan/resolution-gap-weak-ripple) | 37 |
@@ -55,6 +56,13 @@ Eight short notebooks reproduce a central result each in a few minutes on Google
 
 #### In one line each
 
+- **Every ripple.** The same law with no bound on the ripple beyond the
+  window class (η ≤ 1/4): every state satisfies g√ℓ ≥ (1 − ε̄)(1 − η)/(1 + η)
+  ≥ (3/5)(1 − ε̄) for every ℓ ≥ 55.26, and at the resolution the coefficient
+  stays one (proof, and computer-assisted proof at the two ends η = 0 and
+  η = 1/4, joined by a convexity lemma); the true quantity stays far above
+  the law on every strong-ripple window found, and coefficient one for
+  every ripple is conjectured (numerical).
 - **Every focus.** For every periodic window whose ripple is weak in the
   sup norm (η ≤ 1/ℓ), no choice of focus beats the lower side of the log
   law: every state satisfies g√ℓ ≥ 1 − ε̄ for every ℓ = ln(1/σ) ≥ 55.26
