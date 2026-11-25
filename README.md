@@ -17,6 +17,7 @@ Actions) and an archived version with a DOI.
 
 | Paper | Preprint | Code | Checks |
 |---|---|---|---|
+| *Every state keeps its arrow: an unconditional lower bound on the resolution gap of the arrow of time* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24531663.svg)](https://doi.org/10.5281/zenodo.24531663) | [resolution-gap-every-state](https://github.com/neginyan/resolution-gap-every-state) | 8 |
 | *Wherever the observer focuses, whatever the ripple: the lower side of the logarithmic law of the resolution gap for every window of the class* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24418628.svg)](https://doi.org/10.5281/zenodo.24418628) | [resolution-gap-every-ripple](https://github.com/neginyan/resolution-gap-every-ripple) | 26 |
 | *Wherever the observer focuses: the lower side of the logarithmic law of the resolution gap at every focus and every resolution* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24371172.svg)](https://doi.org/10.5281/zenodo.24371172) | [resolution-gap-every-focus](https://github.com/neginyan/resolution-gap-every-focus) | 16 |
 | *When does the fog lift? A switching rule fixed on synthetic worlds, tested by pre-registration on pretrained image diffusion models* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24301908.svg)](https://doi.org/10.5281/zenodo.24301908) | [fog-lift-switch](https://github.com/neginyan/fog-lift-switch) | 71 |
@@ -56,6 +57,13 @@ Eight short notebooks reproduce a central result each in a few minutes on Google
 
 #### In one line each
 
+- **Every state.** The lower side of the law with no condition on the
+  shape of the state: for every state with a finite first moment and
+  Var(X_z) ≤ π², and every σ ≤ 1.5 × 10⁻¹⁴, g ≥ (3/4) α/(ασ + 1268 k̄), which
+  decays like ℓ^(−5/4)(ln ℓ)^(3/4), slower than any power of σ, so the gap
+  never closes at a finite resolution (proof; every constant recomputed by
+  interval arithmetic); sharpening the power to the conjectured ℓ^(−1/2) and
+  widening the range of σ are the next steps.
 - **Every ripple.** The same law with no bound on the ripple beyond the
   window class (η ≤ 1/4): every state satisfies g√ℓ ≥ (1 − ε̄)(1 − η)/(1 + η)
   ≥ (3/5)(1 − ε̄) for every ℓ ≥ 55.26, and at the resolution the coefficient
