@@ -17,6 +17,7 @@ Actions) and an archived version with a DOI.
 
 | Paper | Preprint | Code | Checks |
 |---|---|---|---|
+| *The sharp logarithmic lower bound on the resolution gap of the arrow of time for every state* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24585504.svg)](https://doi.org/10.5281/zenodo.24585504) | [resolution-gap-sharp-power](https://github.com/neginyan/resolution-gap-sharp-power) | 20 |
 | *Every state keeps its arrow: an unconditional lower bound on the resolution gap of the arrow of time* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24531663.svg)](https://doi.org/10.5281/zenodo.24531663) | [resolution-gap-every-state](https://github.com/neginyan/resolution-gap-every-state) | 8 |
 | *Wherever the observer focuses, whatever the ripple: the lower side of the logarithmic law of the resolution gap for every window of the class* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24418628.svg)](https://doi.org/10.5281/zenodo.24418628) | [resolution-gap-every-ripple](https://github.com/neginyan/resolution-gap-every-ripple) | 26 |
 | *Wherever the observer focuses: the lower side of the logarithmic law of the resolution gap at every focus and every resolution* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24371172.svg)](https://doi.org/10.5281/zenodo.24371172) | [resolution-gap-every-focus](https://github.com/neginyan/resolution-gap-every-focus) | 16 |
@@ -25,7 +26,7 @@ Actions) and an archived version with a DOI.
 | *Learned scores on the critically damped Langevin flow: a corrected sampler in 281 steps, and a metric-dependent fragility of the probability flow* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23899157.svg)](https://doi.org/10.5281/zenodo.23899157) | [cld-learned-score-samplers](https://github.com/neginyan/cld-learned-score-samplers) | 24 |
 | *How fine can a hidden ripple be? A two-sided logarithmic law for the resolution gap of the arrow of time* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23746971.svg)](https://doi.org/10.5281/zenodo.23746971) | [resolution-gap-two-sided](https://github.com/neginyan/resolution-gap-two-sided) | 77 |
 | *When the blur is slower than the flow: clipped and corrected samplers on the critically damped Langevin flow* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23689913.svg)](https://doi.org/10.5281/zenodo.23689913) | [cld-corrected-sampler](https://github.com/neginyan/cld-corrected-sampler) | 286 |
-| *Is the resolution gap of the arrow of time uniform?* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23617343.svg)](https://doi.org/10.5281/zenodo.23617343) | [resolution-gap-log-law](https://github.com/neginyan/resolution-gap-log-law) | 65 + 12 |
+| *Is the resolution gap of the arrow of time uniform?* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23617342.svg)](https://doi.org/10.5281/zenodo.23617342) | [resolution-gap-log-law](https://github.com/neginyan/resolution-gap-log-law) | 65 + 12 |
 | *Can a learned score see the margin of the arrow of time?* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23408213.svg)](https://doi.org/10.5281/zenodo.23408213) | [learned-score-arrow-of-time](https://github.com/neginyan/learned-score-arrow-of-time) | 68 |
 | *The resolution gap in many degrees of freedom* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23371932.svg)](https://doi.org/10.5281/zenodo.23371932) | [resolution-gap-many-dof](https://github.com/neginyan/resolution-gap-many-dof) | 543 |
 | *A resolution gap for the coarse-grained arrow of time in nonlinear Hamiltonian flows* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23320603.svg)](https://doi.org/10.5281/zenodo.23320603) | [resolution-gap-arrow-of-time](https://github.com/neginyan/resolution-gap-arrow-of-time) | 336 |
@@ -57,13 +58,23 @@ Eight short notebooks reproduce a central result each in a few minutes on Google
 
 #### In one line each
 
+- **The sharp power.** The lower side of the law for every state, with the
+  conjectured power: for every state with a finite first moment and
+  Var(X_z) ≤ π², and every σ ≤ 2.3 × 10⁻⁸, g ≥ 0.02106/√(ln(1/σ) + 2.990)
+  (and for σ ≤ 10⁻² outside a small set of states), so the gap shrinks no
+  faster than 1/√ln(1/σ); the combs of the two-sided law shrink at exactly
+  this rate, so the power 1/2 is fixed from both sides (proof, self-contained;
+  every constant recomputed by interval arithmetic). The key step is a sheared
+  transposed Heisenberg inequality on the lines of fixed pendulum position,
+  with the log-convexity of the one-dimensional Fisher information along the
+  heat flow.
 - **Every state.** The lower side of the law with no condition on the
   shape of the state: for every state with a finite first moment and
   Var(X_z) ≤ π², and every σ ≤ 1.5 × 10⁻¹⁴, g ≥ (3/4) α/(ασ + 1268 k̄), which
   decays like ℓ^(−5/4)(ln ℓ)^(3/4), slower than any power of σ, so the gap
   never closes at a finite resolution (proof; every constant recomputed by
-  interval arithmetic); sharpening the power to the conjectured ℓ^(−1/2) and
-  widening the range of σ are the next steps.
+  interval arithmetic); the power is sharpened to the conjectured ℓ^(−1/2)
+  in *The sharp power* above.
 - **Every ripple.** The same law with no bound on the ripple beyond the
   window class (η ≤ 1/4): every state satisfies g√ℓ ≥ (1 − ε̄)(1 − η)/(1 + η)
   ≥ (3/5)(1 − ε̄) for every ℓ ≥ 55.26, and at the resolution the coefficient
