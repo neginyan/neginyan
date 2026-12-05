@@ -17,6 +17,7 @@ Actions) and an archived version with a DOI.
 
 | Paper | Preprint | Code | Checks |
 |---|---|---|---|
+| *Where the resolution gap comes from: a round eye, a stretching flow, and the price of curvature* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24859834.svg)](https://doi.org/10.5281/zenodo.24859834) | [resolution-gap-two-payments](https://github.com/neginyan/resolution-gap-two-payments) | 33 |
 | *The sharp logarithmic lower bound on the resolution gap of the arrow of time for every state* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24585504.svg)](https://doi.org/10.5281/zenodo.24585504) | [resolution-gap-sharp-power](https://github.com/neginyan/resolution-gap-sharp-power) | 20 |
 | *Every state keeps its arrow: an unconditional lower bound on the resolution gap of the arrow of time* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24531663.svg)](https://doi.org/10.5281/zenodo.24531663) | [resolution-gap-every-state](https://github.com/neginyan/resolution-gap-every-state) | 8 |
 | *Wherever the observer focuses, whatever the ripple: the lower side of the logarithmic law of the resolution gap for every window of the class* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24418628.svg)](https://doi.org/10.5281/zenodo.24418628) | [resolution-gap-every-ripple](https://github.com/neginyan/resolution-gap-every-ripple) | 26 |
@@ -58,6 +59,16 @@ Eight short notebooks reproduce a central result each in a few minutes on Google
 
 #### In one line each
 
+- **Two payments.** Where the gap comes from: the observer's round blur
+  commutes only with flows that rotate along circles, and at the top of the
+  pendulum the gap of every state is exactly the sum of two payments, the
+  gap the same state would have at the linear saddle (the mismatch) and the
+  rate the observer would see if it sat at the bottom (the curvature). The
+  lower bound of *The sharp power* is a bound on their product, and the power
+  1/2 is its square root; for periodic windows the states of smallest gap pay
+  the two in equal halves, and an uneven split has an exact price (proof;
+  the window results rest on the computer-assisted certificate of the
+  two-sided law; the even split for all states is conjectured).
 - **The sharp power.** The lower side of the law for every state, with the
   conjectured power: for every state with a finite first moment and
   Var(X_z) ≤ π², and every σ ≤ 2.3 × 10⁻⁸, g ≥ 0.02106/√(ln(1/σ) + 2.990)
