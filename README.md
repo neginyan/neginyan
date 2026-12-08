@@ -7,6 +7,8 @@ machine learning.
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0002--7098--970X-A6CE39?logo=orcid&logoColor=white)](https://orcid.org/0009-0002-7098-970X)
 
+Contact: [neginyan@gmail.com](mailto:neginyan@gmail.com)
+
 **How I work.** Every analytical result in my papers is checked by code that
 anyone can run. Each repository below has automated verification (GitHub
 Actions) and an archived version with a DOI.
