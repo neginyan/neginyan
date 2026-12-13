@@ -19,6 +19,8 @@ Actions) and an archived version with a DOI.
 
 | Paper | Preprint | Code | Checks |
 |---|---|---|---|
+| *The resolution gap of the arrow of time at the quantum limit: a logarithmic lower bound for every density operator* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25156586.svg)](https://doi.org/10.5281/zenodo.25156586) | [resolution-gap-quantum-limit](https://github.com/neginyan/resolution-gap-quantum-limit) | 28 |
+| *The order of the strain maximum decides how closely Gaussian coarse-graining can approach the maximal strain rate* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25153690.svg)](https://doi.org/10.5281/zenodo.25153690) | [strain-maximum-order](https://github.com/neginyan/strain-maximum-order) | 18 |
 | *Where the resolution gap comes from: a round eye, a stretching flow, and the price of curvature* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24859834.svg)](https://doi.org/10.5281/zenodo.24859834) | [resolution-gap-two-payments](https://github.com/neginyan/resolution-gap-two-payments) | 33 |
 | *The sharp logarithmic lower bound on the resolution gap of the arrow of time for every state* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24585504.svg)](https://doi.org/10.5281/zenodo.24585504) | [resolution-gap-sharp-power](https://github.com/neginyan/resolution-gap-sharp-power) | 20 |
 | *Every state keeps its arrow: an unconditional lower bound on the resolution gap of the arrow of time* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24531663.svg)](https://doi.org/10.5281/zenodo.24531663) | [resolution-gap-every-state](https://github.com/neginyan/resolution-gap-every-state) | 8 |
@@ -61,6 +63,25 @@ Eight short notebooks reproduce a central result each in a few minutes on Google
 
 #### In one line each
 
+- **Quantum limit.** The law reaches the finest resolution that quantum
+  mechanics allows: for every density operator of the pendulum whose position
+  variance is at most π², at every Gaussian coarse-graining width with
+  σ² ≥ ħ/2, g ≥ 0.0156/√(ln(1/σ) + 3.60) for σ ≤ 2.3 × 10⁻⁸, with one pair of
+  constants from the classical limit to the Husimi scale. At the Husimi
+  scale pure states keep g ≥ 0.3530, while explicit mixtures of coherent
+  states reach g ≤ 1.39/√ln(1/σ) and fall below every pure state for
+  σ ≤ 7.4 × 10⁻⁸: the logarithm is an effect of mixing (proof; every
+  constant certified by interval arithmetic).
+- **Order of the maximum.** Beyond the pendulum: for a one-degree-of-freedom
+  flow the law is set by the order n of the maximum of the strain rate,
+  g ≍ σ^((n−2)/(n+2)) / (ln(1/σ))^(n/(n+2)), determined from both sides in the
+  power of σ and in the power of the logarithm, up to a factor that depends
+  only on n and on the lowest value of the strain-rate function. A rounded
+  maximum gives the logarithmic law for every potential of the class, a flat
+  one a power of the resolution; the upper constant is the ground-state
+  energy of a one-dimensional Schrödinger operator whose Planck constant is
+  set by the resolution (proof; every constant certified in two independent
+  interval arithmetics).
 - **Two payments.** Where the gap comes from: the observer's round blur
   commutes only with flows that rotate along circles, and at the top of the
   pendulum the gap of every state is exactly the sum of two payments, the
