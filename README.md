@@ -19,6 +19,7 @@ Actions) and an archived version with a DOI.
 
 | Paper | Preprint | Code | Checks |
 |---|---|---|---|
+| *The codimension of the set of maximal strain decides how closely Gaussian coarse-graining can approach the maximal strain rate* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25333806.svg)](https://doi.org/10.5281/zenodo.25333806) | [resolution-gap-codimension](https://github.com/neginyan/resolution-gap-codimension) | 27 |
 | *The resolution gap of the arrow of time at the quantum limit: a logarithmic lower bound for every density operator* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25156586.svg)](https://doi.org/10.5281/zenodo.25156586) | [resolution-gap-quantum-limit](https://github.com/neginyan/resolution-gap-quantum-limit) | 28 |
 | *The order of the strain maximum decides how closely Gaussian coarse-graining can approach the maximal strain rate* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25153690.svg)](https://doi.org/10.5281/zenodo.25153690) | [strain-maximum-order](https://github.com/neginyan/strain-maximum-order) | 18 |
 | *Where the resolution gap comes from: a round eye, a stretching flow, and the price of curvature* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24859834.svg)](https://doi.org/10.5281/zenodo.24859834) | [resolution-gap-two-payments](https://github.com/neginyan/resolution-gap-two-payments) | 33 |
@@ -63,6 +64,20 @@ Eight short notebooks reproduce a central result each in a few minutes on Google
 
 #### In one line each
 
+- **Codimension.** In many degrees of freedom the law is decided by the
+  codimension k of the set where the strain rate is maximal, not by the
+  number of degrees of freedom: for every state with a finite second moment
+  and a bounded position variance in the normal directions, the smallest gap
+  decays like 1/√ln(1/σ) for k = 1, like 1/√(ln ln(1/σ)) for k = 2, and stays
+  between two positive constants for k ≥ 3, with explicit two-sided constants
+  from the eigenvalues of the strain-deficit form (proof). For k = 1 and 2 the
+  two constants are within a factor 4/√ν of each other for every form when
+  the potential is even about the maximum, and a rod or a disc carries k = 3
+  over to the laws of k = 2 and k = 1 (proof). For
+  k ≥ 3 the constant of a single Gaussian state is not sharp: proved for
+  strongly anisotropic forms, and for a nearly isotropic form comb-shaped
+  states lie 5–7 % below the smallest Gaussian value found (numerical). A
+  bound-state picture explains the three laws (heuristic).
 - **Quantum limit.** The law reaches the finest resolution that quantum
   mechanics allows: for every density operator of the pendulum whose position
   variance is at most π², at every Gaussian coarse-graining width with
