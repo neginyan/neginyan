@@ -19,6 +19,7 @@ Actions) and an archived version with a DOI.
 
 | Paper | Preprint | Code | Checks |
 |---|---|---|---|
+| *The Fisher information of the Husimi function decides how closely Gaussian coarse-graining of quantum states can approach the maximal strain rate* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25415853.svg)](https://doi.org/10.5281/zenodo.25415853) | [resolution-gap-husimi](https://github.com/neginyan/resolution-gap-husimi) | 23 |
 | *The codimension of the set of maximal strain decides how closely Gaussian coarse-graining can approach the maximal strain rate* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25333806.svg)](https://doi.org/10.5281/zenodo.25333806) | [resolution-gap-codimension](https://github.com/neginyan/resolution-gap-codimension) | 27 |
 | *The resolution gap of the arrow of time at the quantum limit: a logarithmic lower bound for every density operator* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25156586.svg)](https://doi.org/10.5281/zenodo.25156586) | [resolution-gap-quantum-limit](https://github.com/neginyan/resolution-gap-quantum-limit) | 28 |
 | *The order of the strain maximum decides how closely Gaussian coarse-graining can approach the maximal strain rate* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25153690.svg)](https://doi.org/10.5281/zenodo.25153690) | [strain-maximum-order](https://github.com/neginyan/strain-maximum-order) | 18 |
@@ -64,6 +65,18 @@ Eight short notebooks reproduce a central result each in a few minutes on Google
 
 #### In one line each
 
+- **Husimi scale.** In many degrees of freedom at the finest resolution that
+  quantum mechanics allows, one number decides the law: the Fisher
+  information J of the Husimi function. Every complex direction of phase
+  space holds at most one unit of it, and a pure state holds exactly one in
+  every direction, so for every density operator 1 − R ≥ κ*(J − 1)/J − O(σ):
+  information beyond one unit forces a gap of order 1/σ, with a coefficient
+  that is sharp for fully separable potentials; in terms of the Wehrl
+  entropy, every state with ΔS_W < d ln d has J > 1. Mixtures of coherent
+  states, which can have J ≤ 1, obey the classical codimension laws with the
+  constants multiplied by √(1 + η), and above the Husimi scale every state
+  obeys the lower law with √(1 − η) (proof; the remainder constants certified
+  by interval arithmetic).
 - **Codimension.** In many degrees of freedom the law is decided by the
   codimension k of the set where the strain rate is maximal, not by the
   number of degrees of freedom: for every state with a finite second moment
