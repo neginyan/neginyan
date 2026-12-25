@@ -19,6 +19,7 @@ Actions) and an archived version with a DOI.
 
 | Paper | Preprint | Code | Checks |
 |---|---|---|---|
+| *The codimension of the set of maximal strain decides how closely Gaussian coarse-graining of every quantum state can approach the maximal strain rate* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25628784.svg)](https://doi.org/10.5281/zenodo.25628784) | [resolution-gap-codimension-quantum](https://github.com/neginyan/resolution-gap-codimension-quantum) | 16 |
 | *The Fisher information of the Husimi function decides how closely Gaussian coarse-graining of quantum states can approach the maximal strain rate* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25415853.svg)](https://doi.org/10.5281/zenodo.25415853) | [resolution-gap-husimi](https://github.com/neginyan/resolution-gap-husimi) | 23 |
 | *The codimension of the set of maximal strain decides how closely Gaussian coarse-graining can approach the maximal strain rate* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25333806.svg)](https://doi.org/10.5281/zenodo.25333806) | [resolution-gap-codimension](https://github.com/neginyan/resolution-gap-codimension) | 27 |
 | *The resolution gap of the arrow of time at the quantum limit: a logarithmic lower bound for every density operator* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25156586.svg)](https://doi.org/10.5281/zenodo.25156586) | [resolution-gap-quantum-limit](https://github.com/neginyan/resolution-gap-quantum-limit) | 28 |
@@ -65,6 +66,20 @@ Eight short notebooks reproduce a central result each in a few minutes on Google
 
 #### In one line each
 
+- **Every quantum state.** Per unit of Fisher information, at small resolution
+  σ, the Wehrl entropy of a quantum state can neither grow nor fall as fast as
+  the classical flow stretches phase space. How close it can come is decided by
+  the codimension k of the set where the strain rate is maximal, as for
+  classical states: at the Husimi scale the smallest shortfall, divided by σ,
+  has the order 1/√ln(1/σ) for k = 1, 1/√(ln ln(1/σ)) for k = 2, and a constant
+  for k ≥ 3, for every density operator with finite second moments and a
+  bounded position variance in the normal directions, negative Wigner functions
+  included, when one unstable direction is common to the whole set (proof,
+  self-contained; the numerical constants certified in exact rational or
+  interval arithmetic). The lower bounds are explicit; on the two test
+  potentials their remainder falls below one quarter for σ ≤ 2.7 × 10⁻¹⁸ and
+  σ ≤ 5.1 × 10⁻²⁰. Mixtures of coherent states attain the same orders; the
+  sharp constants are open.
 - **Husimi scale.** In many degrees of freedom at the finest resolution that
   quantum mechanics allows, one number decides the law: the Fisher
   information J of the Husimi function. Every complex direction of phase
