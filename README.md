@@ -75,9 +75,9 @@ Eight short notebooks reproduce a central result each in a few minutes on Google
   shell this is the Kolmogorov–Sinai entropy. In the long run no sequence of
   quantum states exceeds the rate given by Pesin's formula, on any time scale
   that tends to infinity, and for states of bounded extent such a rate lasts
-  only for a multiple of ln(1/ħ). Both follow from one estimate at finite ħ
-  and finite time that holds for every density operator with finite second
-  moments (proof). Beyond the window of a single step, pendulum states exceed
+  only for a multiple of ln(1/ħ). Both follow from estimates at finite ħ and
+  finite time; the one behind the upper bound holds for every density operator
+  with finite second moments (proof). Beyond the window of a single step, pendulum states exceed
   the one-step bound by about 0.2 (numerical).
 - **Every quantum state.** Per unit of Fisher information, at small resolution
   σ, the Wehrl entropy of a quantum state can neither grow nor fall as fast as
