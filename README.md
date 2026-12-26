@@ -19,6 +19,7 @@ Actions) and an archived version with a DOI.
 
 | Paper | Preprint | Code | Checks |
 |---|---|---|---|
+| *A finite-resolution Pesin theorem for the Wehrl entropy* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25655871.svg)](https://doi.org/10.5281/zenodo.25655871) | [finite-resolution-pesin](https://github.com/neginyan/finite-resolution-pesin) | 8 |
 | *The codimension of the set of maximal strain decides how closely Gaussian coarse-graining of every quantum state can approach the maximal strain rate* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25628784.svg)](https://doi.org/10.5281/zenodo.25628784) | [resolution-gap-codimension-quantum](https://github.com/neginyan/resolution-gap-codimension-quantum) | 16 |
 | *The Fisher information of the Husimi function decides how closely Gaussian coarse-graining of quantum states can approach the maximal strain rate* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25415853.svg)](https://doi.org/10.5281/zenodo.25415853) | [resolution-gap-husimi](https://github.com/neginyan/resolution-gap-husimi) | 23 |
 | *The codimension of the set of maximal strain decides how closely Gaussian coarse-graining can approach the maximal strain rate* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25333806.svg)](https://doi.org/10.5281/zenodo.25333806) | [resolution-gap-codimension](https://github.com/neginyan/resolution-gap-codimension) | 27 |
@@ -66,6 +67,18 @@ Eight short notebooks reproduce a central result each in a few minutes on Google
 
 #### In one line each
 
+- **Finite-resolution Pesin theorem.** How fast can a quantum state lose its
+  phase-space detail? For nonlinear Hamiltonian flows with bounded smooth
+  potentials the Wehrl entropy of a coherent state grows, per unit time, by
+  the sum of the positive Lyapunov exponents of its classical orbit, for times
+  up to c ln(1/ħ) with c < 1/(6λ₁); averaged over a compact regular energy
+  shell this is the Kolmogorov–Sinai entropy. In the long run no sequence of
+  quantum states exceeds the rate given by Pesin's formula, on any time scale
+  that tends to infinity, and for states of bounded extent such a rate lasts
+  only for a multiple of ln(1/ħ). Both follow from one estimate at finite ħ
+  and finite time that holds for every density operator with finite second
+  moments (proof). Beyond the window of a single step, pendulum states exceed
+  the one-step bound by about 0.2 (numerical).
 - **Every quantum state.** Per unit of Fisher information, at small resolution
   σ, the Wehrl entropy of a quantum state can neither grow nor fall as fast as
   the classical flow stretches phase space. How close it can come is decided by
