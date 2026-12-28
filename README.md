@@ -19,6 +19,7 @@ Actions) and an archived version with a DOI.
 
 | Paper | Preprint | Code | Checks |
 |---|---|---|---|
+| *How steeply can coherence be lost? Bounds in mass, separation, and time* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25718452.svg)](https://doi.org/10.5281/zenodo.25718452) | [coherence-loss-bounds](https://github.com/neginyan/coherence-loss-bounds) | 7 |
 | *A finite-resolution Pesin theorem for the Wehrl entropy* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25655871.svg)](https://doi.org/10.5281/zenodo.25655871) | [finite-resolution-pesin](https://github.com/neginyan/finite-resolution-pesin) | 8 |
 | *The codimension of the set of maximal strain decides how closely Gaussian coarse-graining of every quantum state can approach the maximal strain rate* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25628784.svg)](https://doi.org/10.5281/zenodo.25628784) | [resolution-gap-codimension-quantum](https://github.com/neginyan/resolution-gap-codimension-quantum) | 16 |
 | *The Fisher information of the Husimi function decides how closely Gaussian coarse-graining of quantum states can approach the maximal strain rate* | [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25415853.svg)](https://doi.org/10.5281/zenodo.25415853) | [resolution-gap-husimi](https://github.com/neginyan/resolution-gap-husimi) | 23 |
@@ -67,6 +68,16 @@ Eight short notebooks reproduce a central result each in a few minutes on Google
 
 #### In one line each
 
+- **How steeply can coherence be lost?** How sharp can the border between
+  quantum and classical be? If the loss of coherence follows a linear and
+  positive rule that depends only on the difference of the mass densities of
+  the two branches, it cannot set in more steeply than the square of
+  mass × separation × time. If a body loses its coherence completely, then of
+  its two halves, each displaced alone, at least one keeps no more than 71 %,
+  so in this class there is no sharp mass threshold for bodies that can be
+  divided into parts below it; a rule that has one must let matter at rest act
+  on the coherence of its neighbor. No particular model and no Markov
+  approximation is assumed (proof).
 - **Finite-resolution Pesin theorem.** How fast can a quantum state lose its
   phase-space detail? For nonlinear Hamiltonian flows with bounded smooth
   potentials the Wehrl entropy of a coherent state grows, per unit time, by
